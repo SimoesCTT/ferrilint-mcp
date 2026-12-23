@@ -1,0 +1,11 @@
+[project]
+name="ferrilint-mcp"
+version="1.0.0"
+description="MCP server by SimoesCTT"
+requires-python=">=3.9"
+dependencies=[]
+[project.scripts]
+ferrilint-mcp="server:main"
+[build-system]
+requires=["setuptools"]
+build-backend="setuptools.build_meta"
