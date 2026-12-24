@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.SimoesCTT/ferrilint-mcp -->
+
 # ferrilint MCP
 
 MCP server for AI agents: audit RPM specs and ELF hardening.
